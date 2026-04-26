@@ -1,6 +1,7 @@
 # 🚀 Java Employee Management System
 
 A modern and efficient **Employee Management System** built using **Java, Servlet, JSP, JDBC, MySQL, HTML, and CSS**.
+
 This web application helps manage employee records with an easy-to-use interface and secure database integration.
 
 ---
@@ -8,10 +9,15 @@ This web application helps manage employee records with an easy-to-use interface
 ## ✨ Key Features
 
 ✅ Add New Employee
+
 ✅ View All Employees
+
 ✅ Edit Employee Details
+
 ✅ MySQL Database Integration
+
 ✅ User-Friendly Interface
+
 ✅ Fast and Simple Employee Record Management
 
 ---
@@ -19,12 +25,18 @@ This web application helps manage employee records with an easy-to-use interface
 ## 🛠️ Technologies Used
 
 * ☕ Java
+
 * 🔹 Servlet
-* 🔹 JSP
+
+* 🔹 JSP 
 * 🔌 JDBC
+
 * 🗄️ MySQL
+
 * 🎨 HTML5
+
 * 🎨 CSS3
+
 * 🌐 Apache Tomcat
 
 ---
@@ -32,6 +44,7 @@ This web application helps manage employee records with an easy-to-use interface
 ## ⚙️ Database Setup
 
 ```sql id="v0ye2a"
+
 CREATE DATABASE employee_db;
 
 USE employee_db;
@@ -70,9 +83,13 @@ git clone https://github.com/yourusername/java-employee-management-system.git
 ## 🚀 Future Enhancements
 
 🔹 Secure Admin Login System
+
 🔹 Employee Search & Filters
+
 🔹 Export Data to Excel / PDF
+
 🔹 Attendance Management Module
+
 🔹 Dashboard with Charts & Reports
 
 ---
